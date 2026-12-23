@@ -1,0 +1,4 @@
+<feed xmlns="http://www.w3.org/2005/Atom">
+ <title>Example blog</title><link rel="next" href="https://www.example.com/feeds/posts/default?start-index=2"/>
+ <entry><title>Example post</title><link rel="alternate" type="text/html" href="https://www.example.com/2026/12/hello.html"/></entry>
+</feed>

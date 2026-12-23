@@ -1,0 +1,3 @@
+# Security and privacy
+
+No network fetching, external scripts, analytics, credentials, or uploads outside localhost. XML DOCTYPE declarations are rejected and input size and nesting depth are capped. Use a maintained Python version with current security patches; limits are not a guarantee against hostile input. The loopback server checks Host and Origin and must not be exposed publicly. URLs in the supplied documents can appear in exported reports; review before sharing. The tool does not write uploaded files to disk. Report issues using a fictional example at https://www.webaz.in/p/contact.html.
